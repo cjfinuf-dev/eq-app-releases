@@ -71,6 +71,8 @@ ol.steps p { margin: 4px 0 0; color: var(--muted); max-width: 62ch; }
   -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .note { border: 1px solid var(--line); background: var(--pane); padding: 10px 14px; color: var(--muted); margin-top: 10px; }
 .note b { color: var(--fg); font-weight: 600; }
+.walk { margin: 16px 0 0; color: var(--muted); }
+.walk a { color: var(--fg); font-weight: 600; }
 
 .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
 @media (max-width: 620px) { .two { grid-template-columns: minmax(0, 1fr); } }
@@ -118,7 +120,7 @@ footer a { color: var(--muted); }
   </main>
 
   <section aria-labelledby="how">
-    <h2 id="how">Setting it up, about five minutes</h2>
+    <h2 id="how">Setting it up, about ten minutes</h2>
     <ol class="steps">
       <li><span class="n">1</span><div>
         <h3>Open the installer</h3>
@@ -137,11 +139,12 @@ footer a { color: var(--muted); }
           <span class="kbd">Headphones</span> or <span class="kbd">Speakers</span>, choose OK, and restart the PC when it asks.</p>
       </div></li>
       <li><span class="n">4</span><div>
-        <h3>Turn the volume down, then take over</h3>
-        <p>Open Contra Music Suite from the Start menu and choose <span class="kbd">Take over</span>. Start from a preset such as
-          Bass boost or Vocal presence, or run Find my sound to build one from what you prefer.</p>
+        <h3>Open the Suite and set up your headphones</h3>
+        <p>Open Contra Music Suite from the Start menu. Its setup asks where your headphones are plugged in and which model they
+          are, then starts them on that model's correction from published measurements. It asks you to turn the volume down first.</p>
       </div></li>
     </ol>
+    <p class="walk"><a href="walkthrough.html">Every step with pictures</a>, from the download to your first song.</p>
   </section>
 
   <section class="two" aria-label="What you get">
